@@ -114,15 +114,6 @@ I use **Python, SQL, and machine learning** to explore data, build visualization
 
 <br/>
 
-## 📈 GitHub Stats
-
-<div align="center">
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sona-rajendren&theme=tokyonight" alt="Profile details"/>
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sona-rajendren&theme=tokyonight" alt="Top languages"/>
-</div>
-
-<br/>
-
 <div align="center">
 
 **✨ Turning Data Into Insights. Turning Ideas Into Solutions. ✨**
