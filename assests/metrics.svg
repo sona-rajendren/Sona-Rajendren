@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112" role="img" aria-label="Blinkit analytics results: 5,000 orders, 9 SQL queries, 69.4% on-time delivery, 1.97x marketing ROAS">
+  <g>
+    <rect x="4" y="4" width="238" height="104" rx="14" fill="#0F1330" stroke="#312E81" stroke-width="2"/>
+    <text x="119" y="58" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" fill="#A78BFA">5,000</text>
+    <text x="119" y="88" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#A5B4FC">orders analysed</text>
+  </g>
+  <g>
+    <rect x="254" y="4" width="238" height="104" rx="14" fill="#0F1330" stroke="#312E81" stroke-width="2"/>
+    <text x="369" y="58" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" fill="#818CF8">9</text>
+    <text x="369" y="88" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#A5B4FC">SQL queries · 8 tables</text>
+  </g>
+  <g>
+    <rect x="504" y="4" width="238" height="104" rx="14" fill="#0F1330" stroke="#312E81" stroke-width="2"/>
+    <text x="619" y="58" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" fill="#22D3EE">69.4%</text>
+    <text x="619" y="88" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#A5B4FC">on-time delivery</text>
+  </g>
+  <g>
+    <rect x="754" y="4" width="238" height="104" rx="14" fill="#0F1330" stroke="#312E81" stroke-width="2"/>
+    <text x="869" y="58" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" fill="#2DD4BF">1.97x</text>
+    <text x="869" y="88" text-anchor="middle" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#A5B4FC">marketing ROAS</text>
+  </g>
+</svg>
